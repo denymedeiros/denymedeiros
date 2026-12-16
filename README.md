@@ -73,7 +73,7 @@ A peek at a few development test runs from the private repos 🔒
 
 🏆 **GitHub Trophies**
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=denymedeiros&theme=radical&no-frame=false&no-bg=true&margin-w=4"/>
+  <img alt="GitHub trophies" src="https://trophy.ryglcloud.net/?username=denymedeiros&theme=radical&no-frame=false&no-bg=true&margin-w=4"/>
 </div>
 
 ---
